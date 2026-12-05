@@ -1,0 +1,16 @@
+# Local database & secrets
+trustlens.db
+*.db
+.env
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Temp media
+*.mp4
+*.tmp
