@@ -39,9 +39,9 @@ except ImportError:
 try:
     import mediapipe as mp
 
-    HAS_MEDIAPIPE = True
     mp_face_mesh = mp.solutions.face_mesh
-except ImportError:
+    HAS_MEDIAPIPE = True
+except (ImportError, AttributeError):
     HAS_MEDIAPIPE = False
 
 # ── Page Config ─────────────────────────────────────────
